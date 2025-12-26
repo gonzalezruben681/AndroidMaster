@@ -1,7 +1,8 @@
 package com.example.androidmaster.sintaxis
 
 fun main(){
-
+    //Indice 0 - 6
+    // Tamaño fijo de 7
     val weekDays = arrayOf("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
 
     // Acceder a un elemento del array
@@ -17,6 +18,14 @@ fun main(){
         println("El array tiene más de 8 elementos")
     } else {
         println("El array tiene menos de 8 elementos")
+    }
+
+    for (i in weekDays.indices){
+        println(weekDays[i])
+    }
+
+    for (i in 0 until weekDays.size){
+        println(weekDays[i])
     }
 
     // Iterar un array

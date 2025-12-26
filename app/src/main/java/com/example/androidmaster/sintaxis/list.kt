@@ -19,6 +19,7 @@ fun list() {
 
     // filtrar
     println(readOnly.filter { it == "a" }) // [a]
+    println(readOnly.filter { it.contains("a")})
     // iterar
     readOnly.forEach { println(it) }
     readOnly.forEach { letra -> println(letra) }
@@ -27,8 +28,10 @@ fun list() {
 }
 
 fun mutableList() {
-    var mutableList: MutableList<String> = mutableListOf("a", "b", "c") // Lista mutable
-    mutableList.add("d")
+    val mutableList: MutableList<String> = mutableListOf("a", "b", "c") // Lista mutable
+    mutableList.add("d") // Agregar un elemento al final
+    println(mutableList)
+    mutableList.add(0, "z") // Agregar un elemento en una posición específica
     mutableList.removeAt(0)
     mutableList[0] = "e"
     println(mutableList)

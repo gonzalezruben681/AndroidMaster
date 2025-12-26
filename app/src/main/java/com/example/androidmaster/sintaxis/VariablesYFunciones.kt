@@ -4,7 +4,7 @@ package com.example.androidmaster.sintaxis
  *
  * This is a class to demonstrate the use of variables in Kotlin
  */
-
+val a = 10
 fun main(){
 
 
@@ -26,6 +26,7 @@ fun main(){
      */
 
     // Boolean
+    //val quiere decir value y es una variable constante que no se puede cambiar
     val isTrue:Boolean = true
     val isFalse:Boolean = false
 
@@ -42,7 +43,6 @@ println("Char: $char, Char2: $char2, Char3: $char3, String: $string, isTrue: $is
      * operaciones aritméticas
      */
 
-    val a = 10
     val b = 20
 
     val sum = a + b
